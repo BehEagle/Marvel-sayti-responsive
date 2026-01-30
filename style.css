@@ -1,0 +1,122 @@
+ body {
+      font-family: 'Roboto', sans-serif;
+      background: #000;
+      color: #fff;
+    }
+    
+    .logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 3.5rem;
+      color: #ed1d24;
+      letter-spacing: 3px;
+    }
+    
+    .navbar {
+      background: rgba(0,0,0,0.85) !important;
+      backdrop-filter: blur(8px);
+    }
+    
+    .navbar-nav .nav-link {
+      font-weight: bold;
+      color: #fff !important;
+      transition: color 0.3s;
+    }
+    
+    .navbar-nav .nav-link:hover {
+      color: #ed1d24 !important;
+    }
+    
+    /* Hero Carousel overrides */
+    .carousel-item {
+      height: 100vh;
+      min-height: 700px;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+    
+    .carousel-item::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7));
+    }
+    
+    .carousel-caption {
+      z-index: 2;
+      bottom: 40%;
+      text-shadow: 0 0 20px #000;
+      
+    }
+    
+    .carousel-caption h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(5rem, 12vw, 10rem);
+      color: #fff;
+      letter-spacing: 6px;
+      text-shadow: 0 0 30px #ed1d24;
+    margin-top: -200px;
+    }
+    
+  
+    
+    .btn-marvel {
+      background: #ed1d24;
+      border: none;
+      font-size: 1.3rem;
+      padding: 0.8rem 2.5rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-weight: bold;
+    }
+    
+    .btn-marvel:hover {
+      background: #c81010;
+      transform: scale(1.05);
+      box-shadow: 0 0 30px rgba(237, 29, 36, 0.5);
+    }
+    
+    h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 5rem;
+      color: #ed1d24;
+      letter-spacing: 4px;
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    
+    .card {
+      background: #111;
+      border: none;
+      overflow: hidden;
+      transition: all 0.4s;
+    }
+    
+    .card:hover {
+      transform: translateY(-15px);
+      box-shadow: 0 20px 40px rgba(237, 29, 36, 0.3);
+    }
+    
+    .card-img-top {
+      height: 380px;
+      object-fit: cover;
+      transition: transform 0.6s;
+    }
+    
+    .card:hover .card-img-top {
+      transform: scale(1.1);
+    }
+    
+    .card-body h5 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.2rem;
+    }
+    
+    footer {
+      background: #0a0a0a;
+      border-top: 1px solid #222;
+      padding: 4rem 0 2rem;
+    }
+    #soz{
+      color: #fff;
+    }
